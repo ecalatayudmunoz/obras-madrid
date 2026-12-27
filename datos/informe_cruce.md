@@ -1,6 +1,6 @@
 # Informe de cruce · Fase 1
 
-- Obras municipales en PLACSP: **240**
+- Obras municipales en PLACSP: **243**
 - Obras en el Excel municipal: **0**
 - Cruzadas por expediente: **0**
 - En el Excel pero no en PLACSP: **0** (normal si se adjudicaron antes de los meses cargados)
@@ -9,7 +9,7 @@
 
 | estado_contrato   |   count |
 |:------------------|--------:|
-| resuelta          |     223 |
+| resuelta          |     226 |
 | en evaluación     |      10 |
 | adjudicada        |       4 |
 | en licitación     |       3 |
